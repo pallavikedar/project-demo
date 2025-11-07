@@ -237,14 +237,14 @@ export function Navbar() {
               href="/"
               className="text-l sm:text-l md:text-xl font-bold text-primary hover:text-primary/80 transition whitespace-nowrap"
             >
-              AAAveg Services
-              <div className="text-xs">आवेग सर्विसेस</div>
+             Shree Balaji Dudh Dairy
+              {/* <div className="text-xs">आवेग सर्विसेस</div>
               <div className="flex flex-row justify-between item-center">
                 <div className="text-xs">Canteen/Mess</div>
               </div>
               <div className="bg-red-500 text-white text-l rounded text-center p-1 m-1">
                 Vidyut Bhavan
-              </div>
+              </div> */}
             </Link>
           </div>
 
@@ -388,7 +388,7 @@ export function Navbar() {
 
       {/* Phone Icon at bottom-right inside Navbar */}
       <Link
-        href="tel:8055808899"
+        href=""
         title="For Enquiry"
         className="absolute bottom-2 right-4 flex items-center justify-center bg-red-600 hover:bg-red-700 text-white p-3 rounded-full shadow-md"
       >
